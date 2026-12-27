@@ -23,7 +23,7 @@ export default function Apropos() {
                     <div className="row align-items-center g-5">
                         <div className="col-lg-6 d-flex justify-content-center align-items-center">
     <img
-        src="/image/perfume-hero.jpeg"
+        src="/image/perfume-hero1.jpeg"
         alt="Dimitri Parfums"
         className="apropos-image"
     />

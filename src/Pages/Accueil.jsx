@@ -42,9 +42,9 @@ export default function Accueil({onAddToCart }) {
 
                         </div>
 
-                        <div className="col-lg-6 hero-image">
+                        <div className="col-lg-5 hero-image">
                             <img
-                                src="/image/perfume-hero.jpeg"
+                                src="/image/perfume-hero1.jpeg"
                                 alt="Collection de parfums Dimitri"
                                 
                             />
@@ -75,7 +75,7 @@ export default function Accueil({onAddToCart }) {
                 <div className="collection-card">
 
                     <img
-                        src="/image/homme.jpg"
+                        src="/image/parfum-homme.webp"
                         alt="Collection parfums homme"
                     />
 
@@ -96,7 +96,7 @@ export default function Accueil({onAddToCart }) {
                 <div className="collection-card">
 
                     <img
-                        src="/image/femme.jpg"
+                        src="/image/parfum-femme.jpg"
                         alt="Collection parfums femme"
                     />
 
